@@ -912,3 +912,8 @@
 .post-card-image-contain img {
     object-fit: contain;
 }
+
+/* a figure image linked to its full-size file */
+.post-figure a.zoom {
+    cursor: zoom-in;
+}
